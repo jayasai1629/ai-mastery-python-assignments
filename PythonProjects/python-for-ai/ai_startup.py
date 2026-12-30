@@ -1,0 +1,5 @@
+print("=== JAYA AI LAB ===")
+print("Course: Python for AI")
+print("Model: Demo Model")
+print("Environment ready for practice.")
+print("Waiting for text")
