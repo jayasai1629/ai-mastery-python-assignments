@@ -1,0 +1,11 @@
+print("Part-1")
+name = input("Enter name: ")
+city = input("Enter city: ")
+course = input("Enter course: ")
+age = int(input("Enter age: "))
+print(f"Name: {name}")
+print(f"City: {city}")
+print(f"Course: {course}")
+print(f"Age: {age}")
+print(f"Age next year: {age + 1}")
+
