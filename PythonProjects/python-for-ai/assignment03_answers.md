@@ -1,0 +1,3 @@
+# why whole file will not run because of syntax error: Python first read entire file if there is any error it wont run it will throw the error
+# why correct spelling name is important: Correct spelling of variable names is crucial in programming because it ensures that the code runs without errors. If a variable name is misspelled, the program will not recognize it, leading to runtime errors or unexpected behavior. 
+# does formating document fix all syntax errors: Formatting a document can help improve readability and organization of the code, but it does not fix syntax errors. so they need to be corrected manually by the programmer.
